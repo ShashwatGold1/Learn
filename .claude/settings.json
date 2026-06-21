@@ -1,0 +1,23 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo File was changed >> C:\\Users\\ojhas\\OneDrive\\Desktop\\Learn\\activity.log",
+            "shell": "powershell"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "deny": [
+      "Edit(C:\\Users\\ojhas\\OneDrive\\Desktop\\Learn\\my_server.py)",
+      "Bash(rm*)",
+      "PowerShell(Remove-Item*)"
+    ]
+  }
+}

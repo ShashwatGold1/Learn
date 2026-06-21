@@ -1,0 +1,80 @@
+- generic [ref=e2]:
+  - navigation [ref=e3]:
+    - link "About" [ref=e4] [cursor=pointer]:
+      - /url: https://about.google/?fg=1&utm_source=google-IN&utm_medium=referral&utm_campaign=hp-header
+    - link "Store" [ref=e5] [cursor=pointer]:
+      - /url: https://store.google.com/IN?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-IN
+    - generic [ref=e7]:
+      - generic [ref=e8]:
+        - link "Gmail" [ref=e10] [cursor=pointer]:
+          - /url: https://mail.google.com/mail/&ogbl
+        - link "Search for Images" [ref=e12] [cursor=pointer]:
+          - /url: https://www.google.com/imghp?hl=en&ogbl
+          - text: Images
+      - button "Google apps" [ref=e15] [cursor=pointer]:
+        - img [ref=e16]
+      - link "Sign in" [ref=e20] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e
+  - generic [ref=e22]:
+    - 'link "World Cup 2026: The art of the penalty kick" [ref=e24] [cursor=pointer]':
+      - /url: /search?sca_esv=2b7eacab58a9714b&q=FIFA+World+Cup+2026&oi=ddle&noiga=1&ct=460194180&hl=en-GB&stick=H4sIAAAAAAAC_-NgVuLQz9U3MDYoNJ_AwriIVdjN081RITy_KCdFwbm0QMHIwMgMAKor_7IlAAAA&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQPQgG
+      - 'img "World Cup 2026: The art of the penalty kick" [ref=e26]'
+    - button "Share" [ref=e28]:
+      - generic "Share" [ref=e29] [cursor=pointer]:
+        - img [ref=e33]
+  - search [ref=e36]:
+    - generic [ref=e38]:
+      - generic [ref=e40]:
+        - button "Add files and tools" [ref=e43] [cursor=pointer]:
+          - img [ref=e45]
+        - combobox "Search" [active] [ref=e48]
+        - generic [ref=e49]:
+          - generic [ref=e50]:
+            - button "Search by voice" [ref=e51] [cursor=pointer]:
+              - img [ref=e52]
+            - button "Search by image" [ref=e54] [cursor=pointer]:
+              - img [ref=e55]
+          - link "AI Mode" [ref=e57] [cursor=pointer]:
+            - generic [ref=e59]:
+              - img [ref=e61]
+              - generic [ref=e68]: AI Mode
+      - generic [ref=e70]:
+        - button "Google Search" [ref=e71] [cursor=pointer]
+        - button "I'm Feeling Lucky" [ref=e72] [cursor=pointer]
+  - generic [ref=e75]:
+    - text: "Google offered in:"
+    - link "हिन्दी" [ref=e76] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCDw
+    - link "বাংলা" [ref=e77] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=bn&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCD0
+    - link "తెలుగు" [ref=e78] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=te&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCD4
+    - link "मराठी" [ref=e79] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=mr&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCD8
+    - link "தமிழ்" [ref=e80] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=ta&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCEA
+    - link "ગુજરાતી" [ref=e81] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=gu&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCEE
+    - link "ಕನ್ನಡ" [ref=e82] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=kn&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCEI
+    - link "മലയാളം" [ref=e83] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=ml&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCEM
+    - link "ਪੰਜਾਬੀ" [ref=e84] [cursor=pointer]:
+      - /url: https://www.google.com/setprefs?sig=0_y_q6lsiyFOOH3BFlBxt-jJhFxtg%3D&hl=pa&source=homepage&sa=X&ved=0ahUKEwiM943luZaVAxUGe2wGHVgPDigQ2ZgBCEQ
+  - contentinfo [ref=e86]:
+    - generic [ref=e87]: India
+    - generic [ref=e88]:
+      - generic [ref=e89]:
+        - link "Advertising" [ref=e90] [cursor=pointer]:
+          - /url: https://www.google.com/intl/en_in/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1
+        - link "Business" [ref=e91] [cursor=pointer]:
+          - /url: https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1
+        - link "How Search works" [ref=e92] [cursor=pointer]:
+          - /url: https://google.com/search/howsearchworks/?fg=1
+      - generic [ref=e93]:
+        - link "Privacy" [ref=e94] [cursor=pointer]:
+          - /url: https://policies.google.com/privacy?hl=en-IN&fg=1
+        - link "Terms" [ref=e95] [cursor=pointer]:
+          - /url: https://policies.google.com/terms?hl=en-IN&fg=1
+        - button "Settings" [ref=e99] [cursor=pointer]:
+          - generic [ref=e100]: Settings
